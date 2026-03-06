@@ -1,0 +1,40 @@
+Spring web MVC (Model,View,Controller)
+
+To create web application we need to create MAVEN architype as webapp
+
+->web app defaultly it supports JSP as front end file
+
+------------*********JSP********--------------
+->JSP stands for Java server page
+->It is the Page which is extended by Servlets
+->It is used to write both HTML code and Java code in a single JSP page
+->Defaultly JSP looks like HTML page 
+->After execution of JSP file it will convert into .class file
+->To write Java code in JSP page we need to make use of 3 tages
+1) Declaration tag :- It used to write the declare the Methods and Variables
+
+Syntax :-
+<%! Declaration tag %>
+
+2) Script let tag :-
+It is used to write java code like loops conditions ect's.
+
+Syntax :-
+<% Script let %>
+
+3) Expression tag :-
+->It is used to print the java code as an Out put on web page
+
+<%= Expression tag %>
+
+Note :-
+Should not use Tag inside a Tag
+
+
+
+
+
+
+
+
+
